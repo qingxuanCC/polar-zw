@@ -1,0 +1,22 @@
+# Keep local records, environments and research data out of the repository.
+/*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/demo.py
+!/example.py
+!/test_model.py
+!/polarzw/
+/polarzw/*
+!/polarzw/__init__.py
+!/polarzw/fingerprint.py
+!/polarzw/model.py
+!/polarzw/images.py
+!/polarzw/watermark.py
+!/weights/
+/weights/*
+!/weights/polar17.pt
+!/weights/polar43.pt
+!/weights/polar83.pt
+!/weights/SHA256SUMS

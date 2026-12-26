@@ -1,0 +1,5 @@
+# Install a CUDA-enabled build of PyTorch separately before using this file.
+# See README.md for the original training environment.
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+Pillow>=11.0.0
